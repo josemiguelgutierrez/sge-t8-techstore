@@ -4,8 +4,6 @@
 
 **Empresa:** TechStore - Gutiérrez.
 
-Las capturas obligatorias del enunciado están marcadas como **Captura obligatoria 1 a 6**. El resto son capturas de apoyo que he añadido para que se vea el proceso completo.
-
 ---
 
 ## Antes de empezar: apps instaladas
@@ -18,7 +16,7 @@ Para empezar he instalado las apps de Punto de venta, Inventario, Fabricación y
 
 ## Parte A · Punto de venta
 
-### Productos importados en el PdV · Captura obligatoria 1
+### Productos importados en el PdV
 
 Después, importé los 5 productos con el archivo .csv. La primera vez las tildes me salían mal porque Odoo leyó el archivo con otra codificación, entonces lo que hice fue borrarlos y los volví a importar con UTF-8.
 
@@ -42,7 +40,7 @@ Luego, vendí 2 ratones inalámbricos y 1 teclado mecánico en efectivo.
 
 ![Ticket de la venta](capturas/05-ticket-venta.png)
 
-### Ticket de la devolución · Captura obligatoria 2
+### Ticket de la devolución
 
 Aquí se ve como el cliente devolvió 1 ratón. Lo hice desde la pantalla de la caja del PdV, y el ratón sale con cantidad −1 y se le devuelven 24,08 € en efectivo.
 
@@ -54,7 +52,7 @@ Al cerrar la caja, se calcula el efectivo que debería haber: 100 € de apertur
 
 ![Recuento del cierre de caja](capturas/07-recuento-cierre.png)
 
-### Sesión del PdV cerrada · Captura obligatoria 3
+### Sesión del PdV cerrada
 
 La sesión queda en estado Cerrado y registrado, con 100 € de saldo inicial, 184,46 € de saldo final y 2 pedidos: la venta y la devolución.
 
@@ -79,7 +77,7 @@ La sesión queda en estado Cerrado y registrado, con 100 € de saldo inicial, 1
 
 ![Stock inicial de los componentes](capturas/09-stock-inicial.png)
 
-### Lista de materiales del PC Oficina · Captura obligatoria 4
+### Lista de materiales del PC Oficina
 
 La lista de materiales es por lo que está formado el PC, que lleva 1 placa base, 1 CPU, 2 módulos RAM de 8 GB, 1 SSD de 500 GB y 1 caja ATX.
 
@@ -95,7 +93,7 @@ Después cuando confirmé la orden de 2 PC Oficina, los componentes salían como
 
 ![Orden con componentes no disponibles](capturas/12-orden-sin-stock.png)
 
-### Orden de producción en estado Hecho · Captura obligatoria 5
+### Orden de producción en estado Hecho
 
 Ya luego con un stock suficiente, la orden que se creó, se hizo entera y se puso en Hecho. Se usaron en total 2 placas, 2 CPU, 4 módulos RAM, 2 SSD y 2 cajas.
 
@@ -111,7 +109,7 @@ Después de fabricar el stock cambia, y vemos que el PC Oficina tiene 2 unidades
 
 ## Parte C · Costes y preguntas
 
-### Informe Estructura y costo · Captura obligatoria 6
+### Informe Estructura y costo
 
 En total el fabricar un PC Oficina cuesta 407,50 €, 390 € son de materiales y 17,50 € de mano de obra, que son 12,50 € del montaje y 5 € de la instalación del software.
 
