@@ -1,6 +1,6 @@
 # TechStore: fabricación y punto de venta en Odoo
 
-**Autor:** José Miguel Gutiérrez López · 2.º DAM · Sistemas de Gestión Empresarial · Tema 8
+**Autor:** José Miguel Gutiérrez López · 2.º DAM · Sistemas de Gestión Empresarial
 
 **Empresa:** TechStore - Gutiérrez.
 
